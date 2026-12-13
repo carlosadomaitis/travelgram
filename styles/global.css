@@ -30,7 +30,3 @@ body{
     background-color: var(--background-color);
     font: var(--text)
 }
-
-div{
-    background-color: var(--surface-color);
-}

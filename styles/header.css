@@ -33,3 +33,7 @@ header ul li{
     align-items: center;
     gap: 8px;
 }
+
+div{
+    background-color: var(--surface-color);
+}

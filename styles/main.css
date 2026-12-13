@@ -1,0 +1,12 @@
+main img{
+    width: 286px;
+    height: 286px;
+}
+
+main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    width: 1280px;
+    margin: 0 auto;
+}
