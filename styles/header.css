@@ -1,0 +1,14 @@
+header{
+    display: flex;
+    height: 240px;
+    width: auto;
+    align-items: center;
+}
+
+header section{
+    width: 384px;
+}
+
+header section p{
+    font: --text-md;
+}
