@@ -12,3 +12,7 @@ footer ul{
     gap: 16px;
 
 }
+
+footer p, footer ul li{
+    font: 14px/150% var(--font-family);
+}
