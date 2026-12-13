@@ -9,4 +9,5 @@ main{
     gap: 24px;
     width: 1280px;
     margin: 0 auto;
+    margin-block: 24px;
 }
