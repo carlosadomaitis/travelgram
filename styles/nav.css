@@ -20,3 +20,7 @@ nav ul li:last-child img{
     height: 40px;
 
 }
+
+#hover:hover{
+    color: var(--brand-color);
+}
